@@ -24,7 +24,7 @@ The random function allows you to retrieve a random sacred text. It accepts the 
 
 type (string, optional): This parameter allows you to specify the type of religious text you want to retrieve. You have two options:
 
-'hadith': If you provide 'hadith' as the value for this parameter, the function will retrieve a Hadith (a sayings or actions of the Prophet Muhammad in Islamic tradition).
+'hadith': If you provide 'hadith' as the value for this parameter, the function will retrieve a Hadith (a sayings or actions of the Prophet Muhammad (sallallahu alaihi wasallam peace and blessings be upon our prophet) in Islamic tradition).
 'quran': If you provide 'quran' as the value, the function will retrieve a Quranic verse (a verse from the Quran, the holy book of Islam).
 Default: If you don't specify this parameter, it will return either a Hadith or a Quranic verse, depending on availability.
 book (string, optional): This parameter allows you to specify the name of the book or section you want to retrieve. For example:
@@ -34,7 +34,7 @@ Specific Hadith book name: If you provide the name of a specific Hadith book, it
 section (string, optional): This parameter is used to provide additional details about the text you want to retrieve:
 
 For Quranic verses, you can specify the section, such as 'surah 1', to retrieve a specific chapter and verse from the Quran.
-For Hadith, you can provide a specific Hadith number to retrieve a particular saying or action of the Prophet Muhammad.
+For Hadith, you can provide a specific Hadith number to retrieve a particular saying or action of the Prophet Muhammad (sallallahu alaihi wasallam peace and blessings be upon our prophet).
 language (string, optional): You can specify the language of the text you want. If you don't provide this parameter, the function will return the text in any available language.
 
 `const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });`
