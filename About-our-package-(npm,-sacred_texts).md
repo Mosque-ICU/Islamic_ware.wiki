@@ -1,6 +1,6 @@
 # Sacred Texts Package
 
-The Sacred Texts package **(@mosque-icu/sacred_texts) **is designed to make it easy for developers to access Hadiths and potentially Quranic verses for their applications. This package builds upon the work of the [Hadith API](https://github.com/fawazahmed0/hadith-api) repository to provide a simple interface for retrieving sacred texts.
+The Sacred Texts package **@mosque-icu/sacred_texts)** is designed to make it easy for developers to access Hadiths and potentially Quranic verses for their applications. This package builds upon the work of the [Hadith API](https://github.com/fawazahmed0/hadith-api) repository to provide a simple interface for retrieving sacred texts.
 
 ## Installation
 
