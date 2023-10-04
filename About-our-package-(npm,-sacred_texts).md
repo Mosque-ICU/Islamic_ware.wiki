@@ -27,7 +27,8 @@ The random function allows you to retrieve a random sacred text. It accepts the 
 'hadith': If you provide 'hadith' as the value for this parameter, the function will retrieve a Hadith (a sayings or actions of the Prophet Muhammad (sallallahu alaihi wasallam peace and blessings be upon our prophet) in Islamic tradition).
 'quran': If you provide 'quran' as the value, the function will retrieve a Quranic verse (a verse from the Quran, the holy book of Islam).
 Default: If you don't specify this parameter, it will return either a Hadith or a Quranic verse, depending on availability.
-book (string, optional): This parameter allows you to specify the name of the book or section you want to retrieve. For example:
+
+### book (string, optional): This parameter allows you to specify the name of the book or section you want to retrieve. For example:
 
 'juz1': If you provide 'juz1' as the value, it might retrieve a specific section of the Quran, such as the first section.
 Specific Hadith book name: If you provide the name of a specific Hadith book, it will retrieve Hadith from that book.
