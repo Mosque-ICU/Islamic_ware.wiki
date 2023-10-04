@@ -32,7 +32,7 @@ language (string, optional): Specify the language of the text you want. If not p
 `console.log(randomText);`
 
 
-## **hadith(options?)
+## hadith(options?)
 The hadith function allows you to specifically retrieve a Hadith. It accepts the same optional parameters as random.
 
 
