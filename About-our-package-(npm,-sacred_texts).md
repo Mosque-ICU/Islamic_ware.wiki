@@ -6,12 +6,12 @@ You can install the package using npm:
 
 bash
 Copy code
-npm install @mosque-icu/sacred_texts
+`npm install @mosque-icu/sacred_texts`
 Usage
 Importing the Package
 javascript
 Copy code
-import { random, hadith, quran } from '@mosque-icu/sacred_texts';
+`import { random, hadith, quran } from '@mosque-icu/sacred_texts';`
 random(options?)
 The random function allows you to retrieve a random sacred text. It accepts the following optional parameters:
 
@@ -23,8 +23,8 @@ Example usage:
 
 javascript
 Copy code
-const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });
-console.log(randomText);
+`const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });`
+`console.log(randomText);`
 hadith(options?)
 The hadith function allows you to specifically retrieve a Hadith. It accepts the same optional parameters as random.
 
@@ -32,8 +32,8 @@ Example usage:
 
 javascript
 Copy code
-const specificHadith = hadith({ book: 'sahih_muslim', section: 'Book 1, Hadith 1' });
-console.log(specificHadith);
+`const specificHadith = hadith({ book: 'sahih_muslim', section: 'Book 1, Hadith 1' });`
+`console.log(specificHadith);`
 quran(options?)
 The quran function allows you to specifically retrieve a Quranic verse. It also accepts the same optional parameters as random.
 
@@ -41,8 +41,8 @@ Example usage:
 
 javascript
 Copy code
-const specificVerse = quran({ section: 'surah 2, verse 255' });
-console.log(specificVerse);
+`const specificVerse = quran({ section: 'surah 2, verse 255' });`
+`console.log(specificVerse);`
 Special Thanks
 We would like to express our gratitude to the [Hadith API](https://github.com/fawazahmed0/hadith-api) repository for providing the foundation for this package.
 
