@@ -1,2 +1,2 @@
 
-## [sacred_texts](https://github.com/fawazahmed0/hadith-api)
+## [sacred_texts](https://github.com/mosque-icu/islamic-ware/wiki/About-our-package-(npm,-sacred_texts))
