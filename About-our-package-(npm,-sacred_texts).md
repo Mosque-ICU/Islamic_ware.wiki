@@ -37,7 +37,7 @@ section (string, optional): This parameter is used to provide additional details
 For Quranic verses, you can specify the section, such as 'surah 1', to retrieve a specific chapter and verse from the Quran.
 For Hadith, you can provide a specific Hadith number to retrieve a particular saying or action of the Prophet Muhammad (sallallahu alaihi wasallam peace and blessings be upon our prophet).
 
-language (string, optional): You can specify the language of the text you want. If you don't provide this parameter, the function will return the text in any available language.
+### language (string, optional): You can specify the language of the text you want. If you don't provide this parameter, the function will return the text in any available language.
 
 **available languages are**
 
