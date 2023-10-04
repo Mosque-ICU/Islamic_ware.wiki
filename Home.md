@@ -1,6 +1,6 @@
-Welcome to the Open Source Software wiki!
+Welcome to the Software wiki!
 
-The Open Source Software Hub is an expansive online platform dedicated to providing a vast repository of knowledge, resources, and collaboration opportunities related to open source software development and Software as a Service (SaaS) solutions. Our mission is to serve as a valuable resource for individuals and organizations seeking to explore, create, and contribute to the world of open source software and SaaS packages.
+The  Software wiki is an expansive online platform dedicated to providing a vast repository of knowledge, resources, and collaboration opportunities related to open source software development and Software as a Service (SaaS) solutions. Our mission is to serve as a valuable resource for individuals and organizations seeking to explore, create, and contribute to the world of open source software and SaaS packages.
 
 **Our Mission and Purpose:**
 
