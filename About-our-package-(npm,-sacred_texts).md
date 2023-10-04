@@ -11,11 +11,15 @@ The Sacred Texts package **(@mosque-icu/sacred_texts) **is designed to make it e
 
 
  **Usage**
+
+
 Importing the Package
-javascript
-Copy code
+
 `import { random, hadith, quran } from '@mosque-icu/sacred_texts';`
-random(options?)
+
+## Usage
+
+_**random(options?)**_
 The random function allows you to retrieve a random sacred text. It accepts the following optional parameters:
 
 type (string, optional): Specify whether you want a Hadith, Quranic verse, or any of the two (default). Use 'hadith' or 'quran'.
@@ -27,7 +31,9 @@ language (string, optional): Specify the language of the text you want. If not p
 
 `const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });`
 `console.log(randomText);`
-hadith(options?)
+
+
+_**hadith(options?)**_
 The hadith function allows you to specifically retrieve a Hadith. It accepts the same optional parameters as random.
 
 ### Example usage:
@@ -36,7 +42,8 @@ javascript
 Copy code
 `const specificHadith = hadith({ book: 'sahih_muslim', section: 'Book 1, Hadith 1' });`
 `console.log(specificHadith);`
-quran(options?)
+
+_**quran(options?)**_
 The quran function allows you to specifically retrieve a Quranic verse. It also accepts the same optional parameters as random.
 
 ### Example usage:
