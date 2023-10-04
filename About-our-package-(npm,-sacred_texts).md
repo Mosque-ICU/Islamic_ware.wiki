@@ -10,7 +10,7 @@ The Sacred Texts package **(@mosque-icu/sacred_texts) **is designed to make it e
 `npm install @mosque-icu/sacred_texts`
 
 
-### **Usage**
+ **Usage**
 Importing the Package
 javascript
 Copy code
