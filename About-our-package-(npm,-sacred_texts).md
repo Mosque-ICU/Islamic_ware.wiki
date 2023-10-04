@@ -22,11 +22,20 @@ Importing the Package
 ## random(options?)
 The random function allows you to retrieve a random sacred text. It accepts the following optional parameters:
 
-type (string, optional): Specify whether you want a Hadith, Quranic verse, or any of the two (default). Use 'hadith' or 'quran'.
-book (string, optional): Provide the name of the book or section you want to retrieve. For example, 'juz1' for a Quranic section or a specific Hadith book name.
-section (string, optional): For Quranic verses, you can specify the section, e.g., 'surah 1'. For Hadith, you can provide a specific Hadith number.
-language (string, optional): Specify the language of the text you want. If not provided, it will return any available language.
+type (string, optional): This parameter allows you to specify the type of religious text you want to retrieve. You have two options:
 
+'hadith': If you provide 'hadith' as the value for this parameter, the function will retrieve a Hadith (a sayings or actions of the Prophet Muhammad in Islamic tradition).
+'quran': If you provide 'quran' as the value, the function will retrieve a Quranic verse (a verse from the Quran, the holy book of Islam).
+Default: If you don't specify this parameter, it will return either a Hadith or a Quranic verse, depending on availability.
+book (string, optional): This parameter allows you to specify the name of the book or section you want to retrieve. For example:
+
+'juz1': If you provide 'juz1' as the value, it might retrieve a specific section of the Quran, such as the first section.
+Specific Hadith book name: If you provide the name of a specific Hadith book, it will retrieve Hadith from that book.
+section (string, optional): This parameter is used to provide additional details about the text you want to retrieve:
+
+For Quranic verses, you can specify the section, such as 'surah 1', to retrieve a specific chapter and verse from the Quran.
+For Hadith, you can provide a specific Hadith number to retrieve a particular saying or action of the Prophet Muhammad.
+language (string, optional): You can specify the language of the text you want. If you don't provide this parameter, the function will return the text in any available language.
 
 `const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });`
 `console.log(randomText);`
