@@ -22,7 +22,7 @@ Importing the Package
 ## random(options?)
 The random function allows you to retrieve a random sacred text. It accepts the following optional parameters:
 
-type (string, optional): This parameter allows you to specify the type of religious text you want to retrieve. You have two options:
+### type (string, optional): This parameter allows you to specify the type of religious text you want to retrieve. **You have two options**:
 
 'hadith': If you provide 'hadith' as the value for this parameter, the function will retrieve a Hadith (a sayings or actions of the Prophet Muhammad (sallallahu alaihi wasallam peace and blessings be upon our prophet) in Islamic tradition).
 'quran': If you provide 'quran' as the value, the function will retrieve a Quranic verse (a verse from the Quran, the holy book of Islam).
