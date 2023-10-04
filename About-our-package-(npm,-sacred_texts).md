@@ -19,7 +19,7 @@ Importing the Package
 
 ## Usage
 
-_**random(options?)**_
+## random(options?)
 The random function allows you to retrieve a random sacred text. It accepts the following optional parameters:
 
 type (string, optional): Specify whether you want a Hadith, Quranic verse, or any of the two (default). Use 'hadith' or 'quran'.
@@ -27,27 +27,22 @@ book (string, optional): Provide the name of the book or section you want to ret
 section (string, optional): For Quranic verses, you can specify the section, e.g., 'surah 1'. For Hadith, you can provide a specific Hadith number.
 language (string, optional): Specify the language of the text you want. If not provided, it will return any available language.
 
-### Example usage:
 
 `const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });`
 `console.log(randomText);`
 
 
-_**hadith(options?)**_
+## **hadith(options?)
 The hadith function allows you to specifically retrieve a Hadith. It accepts the same optional parameters as random.
 
-### Example usage:
 
 javascript
 Copy code
 `const specificHadith = hadith({ book: 'sahih_muslim', section: 'Book 1, Hadith 1' });`
 `console.log(specificHadith);`
 
-_**quran(options?)**_
+## quran(options?)
 The quran function allows you to specifically retrieve a Quranic verse. It also accepts the same optional parameters as random.
-
-### Example usage:
-
 
 `const specificVerse = quran({ section: 'surah 2, verse 255' });`
 `console.log(specificVerse);`
