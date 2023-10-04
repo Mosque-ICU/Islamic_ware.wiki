@@ -46,6 +46,7 @@ For Hadith, you can provide a specific Hadith number to retrieve a particular sa
  'arabic', 'bengali', 'english', 'french', 'indonesian', 'russian', 'tamil', 'turkish', 'urdu' 
 
 `const randomText = random({ type: 'hadith', book: 'sahih_bukhari' });`
+
 `console.log(randomText);`
 
 
@@ -56,12 +57,14 @@ The hadith function allows you to specifically retrieve a Hadith. It accepts the
 javascript
 Copy code
 `const specificHadith = hadith({ book: 'sahih_muslim', section: 'Book 1, Hadith 1' });`
+
 `console.log(specificHadith);`
 
 ## quran(options?)
 The quran function allows you to specifically retrieve a Quranic verse. It also accepts the same optional parameters as random.
 
 `const specificVerse = quran({ section: 'surah 2, verse 255' });`
+
 `console.log(specificVerse);`
 
 
