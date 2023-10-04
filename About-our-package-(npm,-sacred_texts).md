@@ -68,4 +68,4 @@ The quran function allows you to specifically retrieve a Quranic verse. It also 
 **Special Thanks**
 We would like to express our gratitude to the [Hadith API](https://github.com/fawazahmed0/hadith-api) repository for providing the foundation for this package.
 
-If you have any questions or encounter issues while using this package, please feel free to [open an issue](https://github.com/your-repo-url/issues) on our** GitHub repository**._ We are here to help!_
+If you have any questions or encounter issues while using this package, please feel free to [open an issue](https://github.com/your-repo-url/issues) on our** GitHub repository** . _ We are here to help!_
